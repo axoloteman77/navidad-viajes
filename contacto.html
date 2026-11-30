@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto e información | Polaris Viajes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"></head>
+<body data-page="contacto">
+<main class="page">
+ <div class="wrap pagehead">
+  <h1 class="sw h2" style="font-size:clamp(2.6rem,6vw,5rem)">Hablemos de tu *viaje*</h1>
+  <p class="sub">Cuéntanos a dónde quieres ir y con quién. Te respondemos el mismo día hábil.</p>
+ </div>
+
+ <section class="wrap two">
+  <div>
+   <div class="facts">
+    <div><h3>Dónde estamos</h3><p data-cfg="dir"></p></div>
+    <div><h3>Horario de atención</h3><p data-cfg="h1"></p><p data-cfg="h2"></p></div>
+    <div><h3>Teléfono y WhatsApp</h3><p><a data-tel data-cfg="tel"></a></p><p><a data-wa>Escríbenos por WhatsApp</a></p></div>
+    <div><h3>Correo</h3><p><a data-mail data-cfg="email"></a></p></div>
+    <div><h3>Redes sociales</h3><p><a href="#">Instagram</a></p><p><a href="#">Facebook</a></p></div>
+   </div>
+  </div>
+  <form class="form card" id="contactform">
+   <label>Tu nombre<input name="n" required autocomplete="name"></label>
+   <label>Correo<input name="c" type="email" required autocomplete="email"></label>
+   <label>Destino de interés
+    <select name="d"><option>Laponia</option><option>Viena</option><option>Quebec</option><option>Nueva York</option><option>Praga</option><option>Gramado</option><option>Otro destino</option></select>
+   </label>
+   <label>Mensaje<textarea name="m" required placeholder="Fechas, cantidad de personas, presupuesto…"></textarea></label>
+   <button class="btn mag gold" type="submit">Enviar por WhatsApp</button>
+   <p id="okmsg" hidden style="color:var(--gold)">Listo, se abrió WhatsApp con tu mensaje. Solo falta enviarlo.</p>
+  </form>
+ </section>
+
+ <section class="block">
+  <div class="wrap two">
+   <div class="pic"><img src="img15" alt="Nuestro equipo"></div>
+   <div>
+    <h2 class="sw h2">Quiénes somos</h2>
+    <p class="sub" style="max-width:48ch">Somos una agencia de viajes que organiza escapadas de Navidad y fin de año. Cuéntale aquí a tus clientes cuántos años llevas, cuántos viajeros has acompañado y qué te hace distinto.</p>
+    <div class="pic" style="margin-top:28px;aspect-ratio:16/9"><img src="img16" alt="Mapa de ubicación"></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="block" style="padding-top:0">
+  <div class="wrap" style="max-width:860px">
+   <h2 class="sw h2">Preguntas frecuentes</h2>
+   <div style="margin-top:28px">
+    <details><summary>¿Cómo reservo un viaje?</summary><p>Agrega el viaje a Mis reservas y confirma por WhatsApp. Nuestro equipo te indica cómo pagar el anticipo.</p></details>
+    <details><summary>¿Qué incluye el precio?</summary><p>Cada viaje indica qué incluye: vuelo, hotel, traslados u otros servicios. El precio es por persona.</p></details>
+    <details><summary>¿Puedo cambiar la fecha?</summary><p>Sí, según la disponibilidad. Escríbenos y revisamos las opciones y condiciones de tu reserva.</p></details>
+    <details><summary>¿Hacen viajes a medida?</summary><p>Sí. Dinos destino, fechas y presupuesto, y armamos una propuesta para ti.</p></details>
+   </div>
+  </div>
+ </section>
+</main>
+<script src="app.js"></script>
+</body></html>
